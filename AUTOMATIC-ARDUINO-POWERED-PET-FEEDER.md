@@ -1,0 +1,35 @@
+# AUTOMATIC ARDUINO POWERED PET FEEDER
+ ## by Yuhan Hu
+
+* Introduction
+      In this project, I designed an automatic pet feeder. Powered by Arduino Uno, using a 3D printed anger, a force sensor, LCD and a stepper motor. This project is inspirited by my friends. Many of my friends have one or more pets. And the cat is the most popular one they choose. Like all pets, their feline friend requires fresh food every morning. But rather than disrupt their sleep or daily routine. Why not build an automatic pet feeder for them?
+
+*  Purpose 
+      The desired automatic pet feeder should be able to provide fresh food when the pet wants to. When a cat or dog come to the feeder and stand on the force sensor, there will be food come out with indicator bulb light up. At the same time, the LCD screen would display the feed quantity.
+
+*  Function
+
+*  Electrical
+      * 1 Arduino Uno
+      * 1 Stepper Motor
+      * 1 Force sensor
+      * 1 3D printed Auger parts
+      * 1 LCD screen
+      * Wires
+
+*  Design
+      To develop the automatic pet feeder, I have one input and two output. The input is the force sensor that when it senses the force on it, it will send data into the Arduino board. Once the Arduino get the force value larger than a constant 50, it will call two outputs to work. The stepper motor will start to work with a LED indicator light up, rotate in a certain degree which can be adjust due to pets’ appetite. At the same time, the program in the Arduino board would count the times that pet have, then you can get the feed quantity displaying on the LCD screen, the other output.  
+
+*  How does it works
+      It basically works well as the desired automatic pet feeder. The stepper motor can rotate in desired degree when the data from force sensor higher than 50. And LCD screen displays the feeder quantity once the motor rotate. 
+
+*  Known Issues 
+      Issues: There is a problem that if the pets continuous keep giving force to the force sensor, the food also will come out continuously. In this way, the pets may eat too much because they lack of ability to self control. 
+
+*  Challenge
+      To solve the issue above, I need to develop more functions in this automatic pets feeder. 
+
+*  Conclusion
+
+*  References
+

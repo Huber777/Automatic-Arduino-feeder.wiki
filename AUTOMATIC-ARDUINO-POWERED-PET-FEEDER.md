@@ -28,7 +28,7 @@
       * Issues: There is a problem that if the pets continuous keep giving force to the force sensor, the food also will come out continuously. In this way, the pets may eat too much because they lack of ability to self control. 
 
 *  Challenge
-      * To solve the issue above, I need to develop more functions in this automatic pets feeder. 
+      * To solve the issue above, I need to develop more functions in this automatic pets feeder. In the further development of this project,  I am going to add a time control of the stepper motor. Thus, the quantity can also be controlled for pet's healthy. If possible, I plan to add a wireless control.
 
 *  Conclusion
 

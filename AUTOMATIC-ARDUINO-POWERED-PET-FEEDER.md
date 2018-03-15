@@ -7,6 +7,7 @@
       * The desired automatic pet feeder should be able to provide fresh food when the pet wants to. When a cat or dog come to the feeder and stand on the force sensor, there will be food come out with indicator bulb light up. At the same time, the LCD screen would display the feed quantity.
 
 *  Function
+      * The automatic pet feeder includes two main parts, force sensor and stepper motor. It not only apply to domesticate pet, but also can be used in large-scale farm or zoo. In this way, the cost of labor can be saved.
 
 *  Electrical
       * 1 Arduino Uno

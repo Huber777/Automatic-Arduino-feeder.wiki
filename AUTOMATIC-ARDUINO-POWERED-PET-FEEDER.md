@@ -1,4 +1,3 @@
-# AUTOMATIC ARDUINO POWERED PET FEEDER
  ## by Yuhan Hu
 
 * Introduction

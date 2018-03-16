@@ -1,7 +1,7 @@
  ## by Yuhan Hu
 
 * Introduction
-     * In this project, I designed an automatic pet feeder. Powered by Arduino Uno, using a 3D printed anger, a force sensor, LCD and a stepper motor. This project is inspirited by my friends. Many of my friends have one or more pets. And the cat is the most popular one they choose. Like all pets, their feline friend requires fresh food every morning. But rather than disrupt their sleep or daily routine. Why not build an automatic pet feeder for them?
+     * In this project, the goal is to design an automatic pet feeder. Powered by Arduino Uno, using a 3D printed anger, a force sensor, LCD and a stepper motor. This project is inspirited by my friends. Many of my friends have one or more pets. And the cat is the most popular one they choose. Like all pets, their feline friend requires fresh food every morning. But rather than disrupt their sleep or daily routine. Why not build an automatic pet feeder for them?
 
 *  Purpose 
       * The desired automatic pet feeder should be able to provide fresh food when the pet wants to. When a cat or dog come to the feeder and stand on the force sensor, there will be food come out with indicator bulb light up. At the same time, the LCD screen would display the feed quantity.
@@ -18,7 +18,7 @@
       * Wires
 ![](https://github.com/Huber777/ECE387Midterm/blob/master/Circuit.jpeg)
 *  Design
-      * To develop the automatic pet feeder, I have one input and two outputs. The input is the force sensor that when it senses the force on it, it will send data into the Arduino board. Once the Arduino get the force value larger than a constant 50, it will call two outputs to work. The stepper motor will start to work with a LED indicator light up, rotate in a certain degree which can be adjust due to pets’ appetite. At the same time, the program in the Arduino board would count the times that pet have, then you can get the feed quantity displaying on the LCD screen, the other output.  
+      * To develop the automatic pet feeder, there are one input and two outputs. The input is the force sensor that when it senses the force on it, it will send data into the Arduino board. Once the Arduino get the force value larger than a constant 50, it will call two outputs to work. The stepper motor will start to work with a LED indicator light up, rotate in a certain degree which can be adjust due to pets’ appetite. At the same time, the program in the Arduino board would count the times that pet have, then you can get the feed quantity displaying on the LCD screen, the other output.  
 ![](https://github.com/Huber777/ECE387Midterm/blob/master/Block%20Diagram.png)
 
 *  How does it work
@@ -33,7 +33,7 @@
       * To contact the force sensor tightly, I can electrical weld the wire and sensor together.
 
 *  Conclusion
-      * In conclusion, I build this automatic pet feeder using Arduino Uno. The main purpose is provide convenience to people who have a pet. 
+      * In conclusion, the automatic pet feeder is build by Arduino Uno. The main purpose is provide convenience to people who have a pet. With that, 
 
 *  References
       *  (2017, October 09). Automatic Arduino Powered Pet Feeder. Retrieved March 16, 2018, from          https://www.instructables.com/id/Automatic-Arduino-Powered-Pet-Feeder/

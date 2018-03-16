@@ -36,4 +36,4 @@
       * In conclusion, I build this automatic pet feeder using Arduino Uno. The main purpose is provide convenience to people who have a pet. 
 
 *  References
-*  (2017, October 09). Automatic Arduino Powered Pet Feeder. Retrieved March 16, 2018, from          https://www.instructables.com/id/Automatic-Arduino-Powered-Pet-Feeder/
+      *  (2017, October 09). Automatic Arduino Powered Pet Feeder. Retrieved March 16, 2018, from          https://www.instructables.com/id/Automatic-Arduino-Powered-Pet-Feeder/

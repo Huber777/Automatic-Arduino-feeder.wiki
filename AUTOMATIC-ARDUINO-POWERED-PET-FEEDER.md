@@ -34,7 +34,7 @@
       * To contact the force sensor tightly, I can electrical weld the wire and sensor together.
 
 *  Conclusion
-      * Finally, the automatic pet feeder is build by Arduino Uno. The main purpose is provide convenience to people who have a pet. It can make more progress using Arduino. For instance, adding the timer makes the feeder more automatic. The food will be provide in certain time and it will be healthful for the pet. Besides the timer, there are more innovations about the feeder to be developed. 
+      * Finally, the automatic pet feeder is build by Arduino Uno. The main purpose is provide convenience to people who have a pet. It can make more progress using Arduino. For instance, adding the timer makes the feeder more automatic. The food will be provide in certain time and it will be healthful for the pet. Besides the timer, there are more innovations about the feeder to be developed in the future. 
 
 *  References
       *  (2017, October 09). Automatic Arduino Powered Pet Feeder. Retrieved March 16, 2018, from          https://www.instructables.com/id/Automatic-Arduino-Powered-Pet-Feeder/

@@ -37,3 +37,4 @@
 
 *  References
       *  (2017, October 09). Automatic Arduino Powered Pet Feeder. Retrieved March 16, 2018, from          https://www.instructables.com/id/Automatic-Arduino-Powered-Pet-Feeder/
+      * Arduino Lesson 16. Stepper Motors. (n.d.). Retrieved March 16, 2018, from https://learn.adafruit.com/adafruit-arduino-lesson-16-stepper-motors/arduino-code

@@ -17,6 +17,7 @@
       * 1 LCD screen
       * Wires
 ![](https://github.com/Huber777/ECE387Midterm/blob/master/Circuit.jpeg)
+![](https://github.com/Huber777/Automatic-Arduino-feeder/blob/master/Circuits.png)
 *  Design
       * To develop the automatic pet feeder, there are one input and two outputs. The input is the force sensor that when it senses the force on it, it will send data into the Arduino board. Once the Arduino get the force value larger than a constant 50, it will call two outputs to work. The stepper motor will start to work with a LED indicator light up, rotate in a certain degree which can be adjust due to pets’ appetite. At the same time, the program in the Arduino board would count the times that pet have, then you can get the feed quantity displaying on the LCD screen, the other output.  
 ![](https://github.com/Huber777/ECE387Midterm/blob/master/Block%20Diagram.png)
